@@ -38,8 +38,9 @@
 ## 📊 GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=arthurdev06&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10&rank_icon=github" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arthurdev06&layout=compact&theme=tokyonight&hide_border=true&border_radius=10&langs_count=6" alt="Top linguagens" />
+  <!-- Cards gerados pelo workflow .github/workflows/stats.yml -->
+  <img height="165" src="./profile/stats.svg" alt="GitHub stats" />
+  <img height="165" src="./profile/top-langs.svg" alt="Top linguagens" />
 </p>
 
 <p align="center">
