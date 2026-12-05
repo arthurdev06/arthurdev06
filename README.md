@@ -39,8 +39,8 @@
 
 <p align="center">
   <!-- Cards gerados pelo workflow .github/workflows/stats.yml -->
-  <img height="165" src="./profile/stats.svg" alt="GitHub stats" />
-  <img height="165" src="./profile/top-langs.svg" alt="Top linguagens" />
+  <img height="165" src="https://raw.githubusercontent.com/arthurdev06/arthurdev06/stats/stats.svg" alt="GitHub stats" />
+  <img height="165" src="https://raw.githubusercontent.com/arthurdev06/arthurdev06/stats/top-langs.svg" alt="Top linguagens" />
 </p>
 
 <p align="center">
